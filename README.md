@@ -138,6 +138,18 @@ The current corpus may be stale, incomplete, or biased, and a lack of supporting
 
 See [`docs/SUBMISSION_DEMO.md`](docs/SUBMISSION_DEMO.md) for a concise presentation walkthrough and acceptance checklist, and [`docs/PRODUCTION_DEPLOYMENT.md`](docs/PRODUCTION_DEPLOYMENT.md) for the AWS/Vercel deployment runbook.
 
+### Article Verification Preview
+
+These four screenshots show saved assessments of the claim “Chandrayaan-3 landed on the Moon.” The Wikipedia evidence was insufficient, while captured ISRO and NASA passages provided provisional support. The analysis panels show zero reviewed support pairs and report that cross-source corroboration was not established. Public live article verification is currently unavailable.
+
+![October claim assessment and pending origin review](docs/images/article-verification-october-analysis.png)
+
+![October evidence from ISRO and NASA](docs/images/article-verification-october-evidence.png)
+
+![November article analysis and origin review status](docs/images/article-verification-november-analysis.png)
+
+![November evidence from ISRO and NASA](docs/images/article-verification-november-evidence.png)
+
 ## Project status
 
 **Deployed functional demonstration.** The FEVER-based evidence verification workflow, secure frontend/backend integration and three illustrative end-to-end cases have been demonstrated. Independent cross-source corroboration and comprehensive accuracy/reliability evaluation remain future work.
